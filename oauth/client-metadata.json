@@ -1,0 +1,12 @@
+{
+  "client_id": "https://freechaos.github.io/oauth/client-metadata.json",
+  "client_name": "Chaos",
+  "client_uri": "https://github.com/seuros/chaos",
+  "redirect_uris": [
+    "http://127.0.0.1/callback",
+    "http://localhost/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
